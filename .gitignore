@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+results/
+*.jsonl
+!trace_agentic.json
+.DS_Store
